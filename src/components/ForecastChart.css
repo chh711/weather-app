@@ -1,0 +1,27 @@
+.forecast-chart-wrap {
+  background: white;
+  border-radius: 20px;
+  padding: 20px 20px 8px;
+  margin-bottom: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+}
+
+.forecast-chart-wrap h3 {
+  font-size: 1rem;
+  color: #333;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.forecast-chart-wrap {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.forecast-chart-wrap h3 {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 12px;
+}
